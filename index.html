@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zubiya Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader" class="loader active">
+        <div class="loader-content">
+            <div class="loader-heart"><span class="heart-piece">❤</span><span class="heart-piece">️</span></div>
+            <div class="loader-text">
+                <div class="loader-name">Zubiya</div>
+                <div class="loader-subtitle">Forever Yours, Faizan</div>
+            </div>
+            <div class="loader-progress"><div class="loader-bar"></div></div>
+            <div class="loader-percentage">0%</div>
+        </div>
+        <canvas id="loader-canvas"></canvas>
+    </div>
+    <canvas id="aurora-canvas"></canvas>
+    <div id="stars-container" class="stars-container"></div>
+    <div id="mouse-glow" class="mouse-glow"></div>
+    <div id="hearts-container" class="hearts-container"></div>
+    <div id="petals-container" class="petals-container"></div>
+    <div id="shooting-stars-container" class="shooting-stars-container"></div>
+    <div id="butterflies-container" class="butterflies-container"></div>
+    <canvas id="fireworks-canvas"></canvas>
+    <canvas id="confetti-canvas"></canvas>
+    <div id="music-player" class="music-player">
+        <button id="music-toggle" class="music-toggle" aria-label="Toggle Music">
+            <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor"></polygon></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><rect x="6" y="4" width="4" height="16" fill="currentColor"></rect><rect x="14" y="4" width="4" height="16" fill="currentColor"></rect></svg>
+        </button>
+        <div class="music-info">
+            <span class="music-title">Our Love Song</span>
+            <span class="music-artist">Forever and Always</span>
+        </div>
+        <input type="range" id="volume-slider" class="volume-slider" min="0" max="100" value="60" aria-label="Volume">
+        <span id="volume-icon" class="volume-icon">🔊</span>
+    </div>
+    <audio id="bg-music" loop preload="auto">
+        <source src="assets/music/romantic.mp3" type="audio/mpeg">
+    </audio>
+    <main id="main-content" class="main-content">
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-badge">A Special Surprise For</div>
+                <h1 class="hero-name"><span class="name-wrapper"><span class="name-letter">Z</span><span class="name-letter">u</span><span class="name-letter">b</span><span class="name-letter">i</span><span class="name-letter">y</span><span class="name-letter">a</span></span></h1>
+                <p class="hero-tagline">Every Love Story Is Beautiful</p>
+                <div class="typewriter-container"><span id="typewriter"></span><span class="typewriter-cursor">|</span></div>
+                <div class="hero-timer">
+                    <span class="timer-label">Together Since</span>
+                    <div class="timer-digits" id="love-counter">
+                        <span class="timer-unit"><span class="timer-value" id="years">0</span><span class="timer-label-sm">Years</span></span><span class="timer-separator">:</span>
+                        <span class="timer-unit"><span class="timer-value" id="months">0</span><span class="timer-label-sm">Months</span></span><span class="timer-separator">:</span>
+                        <span class="timer-unit"><span class="timer-value" id="days">0</span><span class="timer-label-sm">Days</span></span><span class="timer-separator">:</span>
+                        <span class="timer-unit"><span class="timer-value" id="hours">0</span><span class="timer-label-sm">Hours</span></span><span class="timer-separator">:</span>
+                        <span class="timer-unit"><span class="timer-value" id="minutes">0</span><span class="timer-label-sm">Minutes</span></span><span class="timer-separator">:</span>
+                        <span class="timer-unit"><span class="timer-value" id="seconds">0</span><span class="timer-label-sm">Seconds</span></span>
+                    </div>
+                </div>
+                <div class="scroll-indicator"><span>Scroll to Explore</span><div class="scroll-arrow"></div></div>
+            </div>
+        </section>
+        <div id="quotes-container" class="quotes-container"></div>
+        <section id="story" class="story-section">
+            <div class="section-header"><span class="section-number">01</span><h2 class="section-title">Our Story</h2><p class="section-subtitle">A journey of love, laughter, and forever</p></div>
+            <div class="timeline">
+                <div class="timeline-item" data-year="The Beginning"><div class="timeline-marker"></div><div class="timeline-card glass-card"><h3>The moment our eyes met</h3><p>It was a normal day until I saw you, Zubiya. In that instant, my world changed forever. The stars aligned, the universe conspired, and our beautiful love story began.</p><span class="timeline-date">Chapter One ❤️</span></div></div>
+                <div class="timeline-item" data-year="First Date"><div class="timeline-marker"></div><div class="timeline-card glass-card"><h3>Our very first date</h3><p>Walking beside you, time seemed to stand still. Every word, every smile, every shy glance — I knew you were the one I'd been waiting for my entire life.</p><span class="timeline-date">Chapter Two 💕</span></div></div>
+                <div class="timeline-item" data-year="First 'I Love You'"><div class="timeline-marker"></div><div class="timeline-card glass-card"><h3>The moment I said "I love you"</h3><p>Three simple words that carry an ocean of feelings. When I finally said "I love you" to Zubiya, it felt like coming home. Like everything before was just a prelude to this perfect moment.</p><span class="timeline-date">Chapter Three 💖</span></div></div>
+                <div class="timeline-item" data-year="Forever"><div class="timeline-marker"></div><div class="timeline-card glass-card"><h3>Forever and always</h3><p>This is just the beginning. With every sunrise and every sunset, my love for you grows deeper. Zubiya, you are my today and all of my tomorrows.</p><span class="timeline-date">Chapter Forever 💫</span></div></div>
+            </div>
+        </section>
+        <section id="gallery" class="gallery-section">
+            <div class="section-header"><span class="section-number">02</span><h2 class="section-title">Our Moments</h2><p class="section-subtitle">Captured memories, frozen in time — our life together</p></div>
+            <div class="polaroid-grid">
+                <div class="polaroid glass-card" data-src="assets/images/photo1.jpg" data-alt="Our Beautiful Moment"><div class="polaroid-inner"><img src="assets/images/photo1.jpg" alt="Our Beautiful Moment" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23111%22 width=%22300%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23d63384%22 font-size=%2220%22%3E💖 Zubiya 💖%3C/text%3E%3C/svg%3E'"><div class="polaroid-caption">First Memory 📸</div></div><div class="polaroid-shadow"></div></div>
+                <div class="polaroid glass-card" data-src="assets/images/photo2.jpg" data-alt="Adventure Together"><div class="polaroid-inner"><img src="assets/images/photo2.jpg" alt="Adventure Together" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23111%22 width=%22300%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23d63384%22 font-size=%2220%22%3E💖 Zubiya 💖%3C/text%3E%3C/svg%3E'"><div class="polaroid-caption">Adventure Time 🗺️</div></div><div class="polaroid-shadow"></div></div>
+                <div class="polaroid glass-card" data-src="assets/images/photo3.jpg" data-alt="Sweet Smile"><div class="polaroid-inner"><img src="assets/images/photo3.jpg" alt="Sweet Smile" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23111%22 width=%22300%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23d63384%22 font-size=%2220%22%3E💖 Zubiya 💖%3C/text%3E%3C/svg%3E'"><div class="polaroid-caption">Your Smile 😊</div></div><div class="polaroid-shadow"></div></div>
+                <div class="polaroid glass-card" data-src="assets/images/photo4.jpg" data-alt="Beautiful Evening"><div class="polaroid-inner"><img src="assets/images/photo4.jpg" alt="Beautiful Evening" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23111%22 width=%22300%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23d63384%22 font-size=%2220%22%3E💖 Zubiya 💖%3C/text%3E%3C/svg%3E'"><div class="polaroid-caption">Evening Glow 🌅</div></div><div class="polaroid-shadow"></div></div>
+            </div>
+        </section>
+        <div id="lightbox" class="lightbox">
+            <button class="lightbox-close" aria-label="Close">✕</button>
+            <button class="lightbox-nav lightbox-prev" aria-label="Previous">‹</button>
+            <button class="lightbox-nav lightbox-next" aria-label="Next">›</button>
+            <div class="lightbox-content">
+                <img id="lightbox-img" src="" alt="Lightbox Image">
+                <div class="lightbox-caption"></div>
+            </div>
+        </div>
+        <section id="letter" class="letter-section">
+            <div class="section-header"><span class="section-number">04</span><h2 class="section-title">Love Letter</h2><p class="section-subtitle">Words from my heart to yours</p></div>
+            <div class="envelope-wrapper">
+                <div class="envelope glass-card">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-body">
+                        <div class="envelope-heart">💌</div>
+                        <span class="envelope-text">Click to Open</span>
+                    </div>
+                </div>
+                <div class="letter-content glass-card">
+                    <div class="letter-paper">
+                        <div class="letter-header"><span>My Dearest Zubiya,</span></div>
+                        <div class="letter-body">
+                            <p>From the moment our paths crossed, my life has been filled with a kind of magic I never knew existed. You are the sunshine on my cloudy days, the calm in my chaos, and the reason I believe in forever.</p>
+                            <p>Every love song makes sense now, every love story feels real, and every heartbeat whispers your name — <strong>Zubiya</strong>.</p>
+                            <p>I promise to love you not just today, but for all the tomorrows we get to share. To hold you when you're tired, to laugh with you until our sides hurt, and to build a lifetime of memories worth treasuring.</p>
+                            <p>You are my greatest adventure, my sweetest dream, and my most beautiful reality. With you, ordinary moments become extraordinary, and life becomes a masterpiece of love.</p>
+                            <p class="letter-closing">Forever and always,<br><strong>Faizan ❤️</strong></p>
+                        </div>
+                        <div class="letter-wax-seal">❤️</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="gift" class="gift-section">
+            <div class="section-header"><span class="section-number">05</span><h2 class="section-title">A Gift For You</h2><p class="section-subtitle">Click to unwrap something special</p></div>
+            <div class="gift-wrapper">
+                <div class="gift-box glass-card" id="gift-box">
+                    <div class="gift-lid"><div class="gift-ribbon"></div><div class="gift-bow"><span class="bow-loop"></span><span class="bow-loop"></span><span class="bow-loop"></span></div></div>
+                    <div class="gift-body"><div class="gift-ribbon-v"></div></div>
+                    <div class="gift-sparkles"><span>✨</span><span>✨</span><span>✨</span></div>
+                </div>
+                <div class="gift-surprise hidden">
+                    <div class="gift-message glass-card">
+                        <h3>My Gift To You, Zubiya</h3>
+                        <p>My love, my heart, my everything. This is just a small token, but my love for you is boundless. You deserve all the happiness in the world, and I promise to spend every day trying to give it to you.</p>
+                        <span class="signature">Forever Yours, Faizan ❤️</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="proposal" class="proposal-section">
+            <div class="proposal-content glass-card">
+                <div class="proposal-diamond">💍</div>
+                <h2 class="proposal-text">Zubiya,</h2>
+                <p class="proposal-message">Will you make me the happiest person alive?</p>
+                <p class="proposal-question">Will you marry me?</p>
+                <div class="proposal-hearts">💖 💕 💗 💓 💘</div>
+            </div>
+        </section>
+        <footer class="luxury-footer">
+            <div class="footer-content">
+                <div class="footer-signature">
+                    <span class="footer-names">Zubiya and Faizan</span>
+                    <span class="footer-forever">Forever Yours, Faizan ❤️</span>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-text">Made with love, for Zubiya. Every pixel, every word, every animation — all crafted to tell our beautiful love story.</p>
+                <div class="footer-love">❤️❤️❤️</div>
+                <p class="footer-year">© 2025 | A Love Beyond Time</p>
+            </div>
+        </footer>
+    </main>
+    </body>
+    </html>
